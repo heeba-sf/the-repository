@@ -1,0 +1,43 @@
+ p{
+  color:rgba(62, 163, 230, 0.726);
+  font-size: 49px;
+   visibility: unset
+}
+
+
+ .my-p{
+  color:rgb(21, 228, 14);
+  font-size: 40px;
+}
+#test{
+  color:rgb(122, 144, 150);
+  font-size: 40px;
+}
+span{
+  width: 220px;    /* Ignored */
+height: 50px;    /* Ignored */
+margin: 10px;    /* Only left/right counts fully */
+padding: 10px;   /* Only left/right counts fully */
+background-color: #42724e;/* Covers only text area */
+font-size: 40px;
+display: inline;
+/*If you want span to behave like a paragraph visually, set display: block.
+If you want multiple divs side by side, set display: inline-block or use flexbox/grid.*/
+}
+.special,
+.my-p {
+  padding: 15px;
+  margin: 12px 0;
+  background-color: #ededed;
+}
+div span {
+  color: rgb(133, 96, 96);
+}
+img {
+  border-color: rebeccapurple;
+  border-style: dashed;
+  border-width: 10px;
+  border-radius: 10%;
+  width: 500px;
+  height: 700px;
+}
